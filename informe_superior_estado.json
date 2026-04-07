@@ -1,0 +1,21 @@
+{
+    "hora_pc": "2026-03-20 17:13:58",
+    "direccion_1d": "OSO",
+    "direccion_4h": "OSO",
+    "alineacion_superior": "SI",
+    "permiso_superior": "NO",
+    "estado_superior": "FAVOR OSO",
+    "motivo": "TODO QUIETO",
+    "detalle_1d": "BTC no aparece en LOBO; 1D tomada desde ciclo_macro.json",
+    "detalle_4h": "4H tomada desde estructura_1h_estado.json",
+    "todo_quieto": "SI",
+    "repeticiones_contexto": 47,
+    "detalle_quieto": "BTC lleva 47 ciclos sin cambio real en contexto superior.",
+    "archivo_entrada": "filtro_superior_estado.json",
+    "permiso_general": "BLOQUEADO",
+    "motivo_filtro": "Filtro bloquea por falta de permiso superior claro",
+    "vision_matrix": "MATRIX VE BLOQUEO SUPERIOR",
+    "color_vision": "rojo",
+    "bloqueo_superior_activo": "SI",
+    "puede_operar": "NO"
+}

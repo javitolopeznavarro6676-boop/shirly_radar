@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "estado": "ESPERAR",
+  "mensaje": "OSO: pero no estás en zona alta (no estás cerca del Máximo del día). Esperar.",
+  "hora_espana": "2026-03-03 14:25:05",
+  "simbolo": "BTCUSDC",
+  "sesgo_1h": "OSO",
+  "precio": 67057.05,
+  "maximo_del_dia": 70134.57,
+  "minimo_del_dia": 65255.15,
+  "distancia_al_maximo": 3077.520000000004
+}

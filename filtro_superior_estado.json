@@ -1,0 +1,12 @@
+{
+  "hora_pc": "2026-03-29 23:25:57",
+  "archivo_entrada": "contexto_superior_estado.json",
+  "direccion_1d": "TORO",
+  "direccion_4h": "OSO",
+  "alineacion_superior": "NO",
+  "permiso_superior": "NO",
+  "estado_superior": "TRANSICIÓN",
+  "permiso_general": "BLOQUEADO",
+  "motivo": "TODO QUIETO",
+  "motivo_filtro": "Filtro bloquea por mercado en transición"
+}

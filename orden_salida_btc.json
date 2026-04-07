@@ -1,0 +1,11 @@
+{
+  "orden": "FUERA_DEL_MERCADO",
+  "simbolo": "BTCUSDC",
+  "motivo": "TORNADO: movimiento anormal + volumen anormal (posible noticia/limpieza)",
+  "intensidad": {
+    "intensidad_ATR": 3.12,
+    "ratio_vol": 2.12
+  },
+  "hora_madrid": "2026-03-01 14:51:51",
+  "epoch": 1772373111
+}

@@ -1,0 +1,14 @@
+{
+  "hora_pc": "2026-03-29 23:25:55",
+  "direccion_1d": "TORO",
+  "direccion_4h": "OSO",
+  "alineacion_superior": "NO",
+  "permiso_superior": "NO",
+  "estado_superior": "TRANSICIÓN",
+  "motivo": "TODO QUIETO",
+  "detalle_1d": "BTC detectado en LOBO con subida fuerte",
+  "detalle_4h": "4H tomada desde estructura_1h_estado.json",
+  "todo_quieto": "SI",
+  "repeticiones_contexto": 305,
+  "detalle_quieto": "BTC lleva 305 ciclos sin cambio real en contexto superior."
+}

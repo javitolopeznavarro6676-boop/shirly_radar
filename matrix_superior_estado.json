@@ -1,0 +1,15 @@
+{
+  "hora_pc": "2026-03-29 23:25:49",
+  "archivo_entrada": "filtro_superior_estado.json",
+  "direccion_1d": "TORO",
+  "direccion_4h": "OSO",
+  "alineacion_superior": "NO",
+  "permiso_superior": "NO",
+  "permiso_general": "BLOQUEADO",
+  "estado_superior": "TRANSICIÓN",
+  "vision_matrix": "MATRIX VE BLOQUEO SUPERIOR",
+  "color_vision": "rojo",
+  "bloqueo_superior_activo": "SI",
+  "puede_operar": "NO",
+  "motivo": "TODO QUIETO"
+}

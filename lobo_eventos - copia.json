@@ -1,0 +1,48 @@
+{
+  "hora_pc": "2026-03-25 21:20:49",
+  "motivo": "EVENTOS_GEMINI",
+  "eventos": [
+    {
+      "symbol": "BTCUSDC",
+      "pct": 1.623,
+      "precio": 70775.72,
+      "direccion": "SUBIDA",
+      "hora_pc": "2026-03-25 21:20:48"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "pct": 1.626,
+      "precio": 2167.37,
+      "direccion": "SUBIDA",
+      "hora_pc": "2026-03-25 21:20:48"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "pct": 2.422,
+      "precio": 91.35,
+      "direccion": "SUBIDA",
+      "hora_pc": "2026-03-25 21:20:48"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "pct": 2.319,
+      "precio": 3.53e-06,
+      "direccion": "SUBIDA",
+      "hora_pc": "2026-03-25 21:20:49"
+    },
+    {
+      "symbol": "SHIBUSDT",
+      "pct": -0.812,
+      "precio": 6.11e-06,
+      "direccion": "BAJADA",
+      "hora_pc": "2026-03-25 21:20:49"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "pct": 2.559,
+      "precio": 0.09617,
+      "direccion": "SUBIDA",
+      "hora_pc": "2026-03-25 21:20:49"
+    }
+  ]
+}

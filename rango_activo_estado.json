@@ -1,0 +1,43 @@
+{
+  "actualizado": "2026-03-29 23:26:02",
+  "estado_general": "OK",
+  "activos": [
+    {
+      "symbol": "BTCUSDC",
+      "pct": 1.623,
+      "estado": "FUERA DE RANGO",
+      "motivo": "movimiento suficiente"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "pct": 2.559,
+      "estado": "FUERA DE RANGO",
+      "motivo": "movimiento suficiente"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "pct": 1.626,
+      "estado": "FUERA DE RANGO",
+      "motivo": "movimiento suficiente"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "pct": 2.319,
+      "estado": "FUERA DE RANGO",
+      "motivo": "movimiento suficiente"
+    },
+    {
+      "symbol": "SHIBUSDT",
+      "pct": -0.812,
+      "estado": "EN RANGO",
+      "motivo": "movimiento débil"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "pct": 2.422,
+      "estado": "FUERA DE RANGO",
+      "motivo": "movimiento suficiente"
+    }
+  ],
+  "origen": "modulo_rango_activo"
+}

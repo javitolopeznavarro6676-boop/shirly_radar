@@ -1,0 +1,93 @@
+{
+  "lineas": {
+    "PRIMERA": [
+      "BTCUSDC",
+      "DOGEUSDT",
+      "SOLUSDT"
+    ],
+    "SEGUNDA": [
+      "PEPEUSDT",
+      "ETHUSDT",
+      "SHIBUSDT"
+    ],
+    "TERCERA": []
+  },
+  "ranking": [
+    {
+      "symbol": "BTCUSDC",
+      "score": 9999.0,
+      "motivo": "score=1.62 | fuerza=1.62% | activo maestro",
+      "linea": "PRIMERA"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "score": 2.559,
+      "motivo": "score=2.56 | fuerza=2.56%",
+      "linea": "PRIMERA"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "score": 2.422,
+      "motivo": "score=2.42 | fuerza=2.42%",
+      "linea": "PRIMERA"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "score": 2.319,
+      "motivo": "score=2.32 | fuerza=2.32%",
+      "linea": "SEGUNDA"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "score": 1.626,
+      "motivo": "score=1.63 | fuerza=1.63%",
+      "linea": "SEGUNDA"
+    },
+    {
+      "symbol": "SHIBUSDT",
+      "score": 0.812,
+      "motivo": "score=0.81 | fuerza=0.81%",
+      "linea": "SEGUNDA"
+    }
+  ],
+  "activos": [
+    {
+      "symbol": "BTCUSDC",
+      "score": 9999.0,
+      "motivo": "score=1.62 | fuerza=1.62% | activo maestro",
+      "linea": "PRIMERA"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "score": 2.559,
+      "motivo": "score=2.56 | fuerza=2.56%",
+      "linea": "PRIMERA"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "score": 2.422,
+      "motivo": "score=2.42 | fuerza=2.42%",
+      "linea": "PRIMERA"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "score": 2.319,
+      "motivo": "score=2.32 | fuerza=2.32%",
+      "linea": "SEGUNDA"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "score": 1.626,
+      "motivo": "score=1.63 | fuerza=1.63%",
+      "linea": "SEGUNDA"
+    },
+    {
+      "symbol": "SHIBUSDT",
+      "score": 0.812,
+      "motivo": "score=0.81 | fuerza=0.81%",
+      "linea": "SEGUNDA"
+    }
+  ],
+  "actualizado": "2026-03-29 23:25:49",
+  "origen": "halcon_sectorial_auto"
+}

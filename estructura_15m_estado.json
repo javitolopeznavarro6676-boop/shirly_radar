@@ -1,0 +1,13 @@
+{
+  "fecha_madrid": "2026-03-03 14:24:19",
+  "symbol": "BTCUSDC",
+  "sesgo_1h": "DESCONOCIDO",
+  "setup_listo": false,
+  "motivo": "Sesgo 1H = DESCONOCIDO. 15M no activa jugada OSO.",
+  "techo_15m": 69493.88,
+  "precio_actual": 67096.99,
+  "nivel_confirmacion": 68993.88,
+  "objetivo_1": 68593.88,
+  "objetivo_2": 67993.88,
+  "caida": 2396.89
+}

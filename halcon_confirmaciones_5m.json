@@ -1,0 +1,13 @@
+{
+  "estado": "ESPERAR",
+  "mensaje": "TENDENCIA OSO EN 1H. Esperando confirmación de 15M.",
+  "hora_espana": "2026-04-04 16:36:30",
+  "direccion_1h": "OSO",
+  "linea_btc": "PRIMERA",
+  "simbolo": "BTCUSDC",
+  "precio": 67057.05,
+  "filtro_15m": {
+    "escenario_listo": false,
+    "motivo": "Sesgo 1H = DESCONOCIDO. 15M no activa jugada OSO."
+  }
+}

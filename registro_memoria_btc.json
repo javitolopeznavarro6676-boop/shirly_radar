@@ -1,0 +1,12 @@
+{
+    "activo": "BTCUSDC",
+    "records_1h": {
+        "min": 67831.7,
+        "max": 68267.27
+    },
+    "records_4d": {
+        "min": 65000.0,
+        "max": 68589.49
+    },
+    "mensaje": "MEMORIA ACTUALIZADA CORRECTAMENTE"
+}

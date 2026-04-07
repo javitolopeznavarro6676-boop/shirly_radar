@@ -1,0 +1,334 @@
+{
+  "senales": {
+    "MODO_COGNITIVO": "TORO|TENDENCIA_ALCISTA|IMPULSO_ALCISTA",
+    "MODO_COGNITIVO_REBOTE": "EVENTO_REBOTE|REANUDA_TENDENCIA|1"
+  },
+  "trades": {},
+  "usados": {},
+  "meta": {},
+  "disparador_historia_btc": {
+    "contexto_macro": null,
+    "contexto_micro": null,
+    "evento_cambio_historia": null,
+    "nivel_ancla_rebote": null,
+    "en_rango": null,
+    "movement_id": null,
+    "price_vs_ancla": null
+  },
+  "btc_contexto_suave": {
+    "contexto": "RANGO",
+    "nota": "",
+    "ts": 1772544323
+  },
+  "disparos_estructurales": [
+    {
+      "ts": 1772540383,
+      "hora": "2026-03-03 13:19:43",
+      "symbol": "ADAUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 0.2655,
+      "hod": 0.2771,
+      "lod": 0.2627,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772541479,
+      "hora": "2026-03-03 13:37:59",
+      "symbol": "SOLUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 84.28,
+      "hod": 87.32,
+      "lod": 83.7,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772541692,
+      "hora": "2026-03-03 13:41:32",
+      "symbol": "DOGEUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 0.09009,
+      "hod": 0.09385,
+      "lod": 0.08923,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772541703,
+      "hora": "2026-03-03 13:41:43",
+      "symbol": "ADAUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 0.2646,
+      "hod": 0.2771,
+      "lod": 0.2627,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772542430,
+      "hora": "2026-03-03 13:53:50",
+      "symbol": "SOLUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 84.24,
+      "hod": 87.32,
+      "lod": 83.7,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772543126,
+      "hora": "2026-03-03 14:05:26",
+      "symbol": "ETHUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 1955.8,
+      "hod": 2041.48,
+      "lod": 1939.1,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772543157,
+      "hora": "2026-03-03 14:05:57",
+      "symbol": "ADAUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 0.2641,
+      "hod": 0.2771,
+      "lod": 0.2627,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772543297,
+      "hora": "2026-03-03 14:08:17",
+      "symbol": "XRPUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 1.3525,
+      "hod": 1.3953,
+      "lod": 1.3422,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772543330,
+      "hora": "2026-03-03 14:08:50",
+      "symbol": "DOGEUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 0.08995,
+      "hod": 0.09385,
+      "lod": 0.08923,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772543342,
+      "hora": "2026-03-03 14:09:02",
+      "symbol": "SOLUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 84.04,
+      "hod": 87.32,
+      "lod": 83.7,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772543618,
+      "hora": "2026-03-03 14:13:38",
+      "symbol": "BNBUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 625.38,
+      "hod": 643.29,
+      "lod": 621.0,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772544042,
+      "hora": "2026-03-03 14:20:42",
+      "symbol": "ETHUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 1957.94,
+      "hod": 2041.48,
+      "lod": 1939.1,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772544261,
+      "hora": "2026-03-03 14:24:21",
+      "symbol": "SOLUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 84.09,
+      "hod": 87.32,
+      "lod": 83.7,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772544262,
+      "hora": "2026-03-03 14:24:22",
+      "symbol": "XRPUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 1.3516,
+      "hod": 1.3953,
+      "lod": 1.3422,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    },
+    {
+      "ts": 1772544304,
+      "hora": "2026-03-03 14:25:04",
+      "symbol": "DOGEUSDT",
+      "decision": "TORO",
+      "zona": "SUELO",
+      "precio": 0.08998,
+      "hod": 0.09385,
+      "lod": 0.08923,
+      "contexto_btc": "RANGO",
+      "nota_btc": "",
+      "alineado": true,
+      "confirmacion_1m": true
+    }
+  ],
+  "disparo_ultimo_ts_por_symbol": {
+    "ADAUSDT": 1772543157,
+    "SOLUSDT": 1772544261,
+    "DOGEUSDT": 1772544304,
+    "ETHUSDT": 1772544042,
+    "XRPUSDT": 1772544262,
+    "BNBUSDT": 1772543618
+  },
+  "rango_operable_btc_last_status": "NO_SEÑAL|bias=TORO|zona=TECHO|rango=6130|motivo=Sin confirmación.",
+  "autonomo": {
+    "DOGEUSDT": 1772640340,
+    "SOLUSDT": 1772640187,
+    "ETHUSDT": 1772639978,
+    "ADAUSDT": 1772640390,
+    "XRPUSDT": 1772640290,
+    "BNBUSDT": 1772639800,
+    "BTCUSDC": 1772640187,
+    "LTCUSDT": 1772640340,
+    "OPUSDT": 1772640187,
+    "AVAXUSDT": 1772638741,
+    "LINKUSDT": 1772639800
+  },
+  "microrango": {
+    "ADAUSDT_LONG": 1772579136
+  },
+  "impulso_5m_memoria_base": {
+    "BTCUSDC": {
+      "t0": 1772640150.0181112,
+      "p0": 73492.62
+    },
+    "ETHUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 2152.71
+    },
+    "BNBUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 661.27
+    },
+    "SOLUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 92.89
+    },
+    "XRPUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 1.4674
+    },
+    "ADAUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 0.2826
+    },
+    "AVAXUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 9.72
+    },
+    "LINKUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 9.53
+    },
+    "DOGEUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 0.09965
+    },
+    "MATICUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 0.3794
+    },
+    "LTCUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 57.01
+    },
+    "SHIBUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 5.82e-06
+    },
+    "PEPEUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 3.74e-06
+    },
+    "OPUSDT": {
+      "t0": 1772640150.0181112,
+      "p0": 0.1319
+    }
+  },
+  "impulso_5m_last_alert": {},
+  "activo_caliente_last_emit_ts:DOGEUSDT": 1772659142.070378,
+  "activo_caliente_last_emit_ts:ETHUSDT": 1772659142.070378,
+  "activo_caliente_last_emit_ts:LINKUSDT": 1772659180.964108,
+  "activo_caliente_last_emit_ts:BTCUSDC": 1772659271.8879933,
+  "activo_caliente_last_emit_ts:ADAUSDT": 1772657177.5865893,
+  "activo_caliente_last_emit_ts:PEPEUSDT": 1772658287.0732105,
+  "activo_caliente_last_emit_ts:SHIBUSDT": 1772652062.3174815,
+  "activo_caliente_last_emit_ts:XRPUSDT": 1772658134.7217164,
+  "activo_caliente_last_emit_ts:SOLUSDT": 1772657416.4842029,
+  "cooldowns_activo_caliente": {},
+  "cooldowns_lobo": {
+    "DOGEUSDT": 1772745734.0565958,
+    "PEPEUSDT": 1772740283.7244904,
+    "BTCUSDC": 1772742099.094853
+  }
+}

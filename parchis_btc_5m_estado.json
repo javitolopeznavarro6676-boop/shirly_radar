@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "estado": "ESPERAR",
+  "mensaje": "OSO: pero NO estás en zona premium (no estás cerca del HOD). Esperar.",
+  "timestamp_madrid": "2026-03-03 14:25:08",
+  "symbol": "BTCUSDC",
+  "sesgo_1h": "OSO",
+  "precio": 67030.27,
+  "hod": 70134.57,
+  "lod": 65255.15,
+  "distancia_a_hod": 3104.300000000003
+}

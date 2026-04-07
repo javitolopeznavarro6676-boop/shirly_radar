@@ -1,0 +1,25 @@
+{
+  "prev_rango": {
+    "hod": 68250.0,
+    "lod": 66056.01,
+    "rango_abs": 2193.9900000000052,
+    "fecha_madrid": "2026-03-01 03:10:19",
+    "motivos": [
+      "NUEVO_HOD_SIGNIFICATIVO",
+      "EXPANSION_RANGO_56.94%",
+      "ACEPTACION_FUERA_RANGO_ARRIBA"
+    ]
+  },
+  "last_snapshot": {
+    "hod": 68250.0,
+    "lod": 66056.01,
+    "rango_abs": 2193.9900000000052,
+    "close": 67011.0,
+    "prev_hod": 68250.0,
+    "prev_lod": 66056.01,
+    "prev_rango_abs": 2193.9900000000052,
+    "expansion_pct": 0.0,
+    "aceptacion": null
+  },
+  "last_event_ts": 1772331019
+}

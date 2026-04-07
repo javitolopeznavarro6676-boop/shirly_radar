@@ -1,0 +1,155 @@
+{
+  "ts": "2026-03-27 18:22:55",
+  "radar": [
+    {
+      "symbol": "CUSDT",
+      "last": 0.0934,
+      "pct_24h": 47.319,
+      "quote_vol": 17099763.83285
+    },
+    {
+      "symbol": "STGUSDT",
+      "last": 0.2544,
+      "pct_24h": 28.161,
+      "quote_vol": 12900778.17075
+    },
+    {
+      "symbol": "KNCUSDT",
+      "last": 0.1662,
+      "pct_24h": 20.435,
+      "quote_vol": 6224313.1313
+    },
+    {
+      "symbol": "PIXELUSDT",
+      "last": 0.00946,
+      "pct_24h": 19.595,
+      "quote_vol": 9331445.700812
+    },
+    {
+      "symbol": "ETHFIUSDT",
+      "last": 0.464,
+      "pct_24h": -11.281,
+      "quote_vol": 5127344.642
+    },
+    {
+      "symbol": "KITEUSDT",
+      "last": 0.1884,
+      "pct_24h": -10.157,
+      "quote_vol": 13805816.87847
+    },
+    {
+      "symbol": "KATUSDT",
+      "last": 0.01191,
+      "pct_24h": -9.223,
+      "quote_vol": 16007071.4964
+    },
+    {
+      "symbol": "WLDUSDT",
+      "last": 0.2661,
+      "pct_24h": -9.181,
+      "quote_vol": 25940509.5134
+    },
+    {
+      "symbol": "ANKRUSDT",
+      "last": 0.00515,
+      "pct_24h": 8.65,
+      "quote_vol": 6687832.076176
+    },
+    {
+      "symbol": "BARDUSDT",
+      "last": 0.3848,
+      "pct_24h": -7.943,
+      "quote_vol": 8898282.64917
+    },
+    {
+      "symbol": "ZROUSDT",
+      "last": 2.019,
+      "pct_24h": -7.343,
+      "quote_vol": 10137410.93845
+    },
+    {
+      "symbol": "CFGUSDT",
+      "last": 0.148,
+      "pct_24h": 6.936,
+      "quote_vol": 88947589.91914
+    },
+    {
+      "symbol": "ENAUSDT",
+      "last": 0.0918,
+      "pct_24h": -5.943,
+      "quote_vol": 13377584.782636
+    },
+    {
+      "symbol": "TONUSDT",
+      "last": 1.212,
+      "pct_24h": -5.754,
+      "quote_vol": 9173913.72129
+    },
+    {
+      "symbol": "DYDXUSDT",
+      "last": 0.092,
+      "pct_24h": 5.747,
+      "quote_vol": 6930160.074454
+    },
+    {
+      "symbol": "AXSUSDT",
+      "last": 1.117,
+      "pct_24h": 5.179,
+      "quote_vol": 5891091.53229
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "last": 100.18,
+      "pct_24h": -4.998,
+      "quote_vol": 9663394.90638
+    },
+    {
+      "symbol": "RENDERUSDT",
+      "last": 1.674,
+      "pct_24h": -4.994,
+      "quote_vol": 7675085.28387
+    },
+    {
+      "symbol": "APTUSDT",
+      "last": 0.984,
+      "pct_24h": -4.928,
+      "quote_vol": 5305411.52348
+    },
+    {
+      "symbol": "SOLUSDT",
+      "last": 82.91,
+      "pct_24h": -4.92,
+      "quote_vol": 300432826.2219
+    },
+    {
+      "symbol": "ROBOUSDT",
+      "last": 0.02363,
+      "pct_24h": -4.833,
+      "quote_vol": 460079264.03773
+    },
+    {
+      "symbol": "PENGUUSDT",
+      "last": 0.006548,
+      "pct_24h": -4.756,
+      "quote_vol": 7310167.820085
+    },
+    {
+      "symbol": "FILUSDT",
+      "last": 0.84,
+      "pct_24h": -4.654,
+      "quote_vol": 10482935.34927
+    },
+    {
+      "symbol": "TAOUSDT",
+      "last": 324.3,
+      "pct_24h": -4.646,
+      "quote_vol": 105916537.98626
+    },
+    {
+      "symbol": "POLUSDT",
+      "last": 0.0901,
+      "pct_24h": -4.555,
+      "quote_vol": 5627842.75952
+    }
+  ]
+}

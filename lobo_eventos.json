@@ -1,0 +1,48 @@
+{
+  "hora_pc": "2026-04-05 14:58:06",
+  "motivo": "EVENTOS_MERCADO",
+  "eventos": [
+    {
+      "symbol": "BTCUSDC",
+      "pct": -0.489,
+      "precio": 66776.61,
+      "direccion": "BAJADA",
+      "hora_pc": "2026-04-05 14:58:04"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "pct": -1.011,
+      "precio": 2029.01,
+      "direccion": "BAJADA",
+      "hora_pc": "2026-04-05 14:58:05"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "pct": -1.398,
+      "precio": 78.99,
+      "direccion": "BAJADA",
+      "hora_pc": "2026-04-05 14:58:05"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "pct": -1.78,
+      "precio": 3.31e-06,
+      "direccion": "BAJADA",
+      "hora_pc": "2026-04-05 14:58:05"
+    },
+    {
+      "symbol": "SHIBUSDT",
+      "pct": -1.356,
+      "precio": 5.82e-06,
+      "direccion": "BAJADA",
+      "hora_pc": "2026-04-05 14:58:06"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "pct": -1.034,
+      "precio": 0.09001,
+      "direccion": "BAJADA",
+      "hora_pc": "2026-04-05 14:58:06"
+    }
+  ]
+}

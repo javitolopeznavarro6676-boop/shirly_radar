@@ -1,0 +1,17 @@
+==================== TEST WALL STREET ====================
+
+HORA:
+ACTIVO:
+ORDEN SHIRLY:
+
+CLASIFICACIÓN:
+[ ] CORRECTO
+[ ] DEMASIADO PRONTO
+[ ] DEMASIADO TARDE
+[ ] INTERPRETACIÓN ERRÓNEA
+
+PRECIO EN ESE MOMENTO:
+QUE HIZO EL MERCADO DESPUÉS:
+
+NOTA RÁPIDA:
+===========================================================

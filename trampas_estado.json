@@ -1,0 +1,11 @@
+{
+  "hora_pc": "2026-03-14 17:18:23",
+  "estado_superior": "FAVOR OSO",
+  "contador_trampas_alcistas": 0,
+  "contador_trampas_bajistas": 0,
+  "contador_total_trampas": 0,
+  "candidatas_activas": [],
+  "historial_trampas": [],
+  "ultima_trampa_confirmada": null,
+  "motivo": "Sin cambios en trampas"
+}
